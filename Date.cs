@@ -13,21 +13,18 @@ public class Date
 
       public Date()
     {
-        day=1;
-        month=1;
-        year=2008;
+       
     }
           public Date(int day)
     {
         this.day=day;
-        month=1;
-        year=2008;
+      
     }
            public Date(int day, int month )
     {
         this.day=day;
         this.month=month;
-        year=2008;
+       
     }
               public Date(int day, int month, int year )
     {
@@ -54,9 +51,10 @@ public class Date
     {
         return year;
     }
-      public override  string ToString()
+      public   string ToString()
     {
-   return $"{day:D2}/{month:D2}/{year:D4}";
+   return $"{day}/{month}/{year}";
+
 
     }
 }

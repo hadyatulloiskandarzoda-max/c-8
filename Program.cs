@@ -23,13 +23,8 @@
     //Console.WriteLine($"Diametr: {circle.GetDiameter()}");
     //Console.WriteLine($"Circumference:: {circle.GetCircumference()}");
      
-
+    Date d=new Date(2,05,2008);
+    Console.WriteLine($"{d.ToString()}");
+    
      
-         Date d = new Date();
-         Console.WriteLine(d); 
-        Date d1 = new Date(5);
-         Console.WriteLine(d1);
-        Date d2 = new Date(5, 3);
-        d2.SetDate(9, 12, 2025); 
-        Date d3= new Date(5, 3, 2024);
-        Console.WriteLine(d3);  
+        
